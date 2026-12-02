@@ -1,0 +1,49 @@
+============================================================
+PLACEMENT READINESS REPORT - S001
+Generated: 2026-12-02 10:37
+============================================================
+
+STUDENT PROFILE
+  - CGPA              : 8.72
+  - Attendance        : 61.7
+  - Internships       : 2
+  - Projects          : 0
+  - Certifications    : 4
+  - Coding Skills     : Beginner
+  - Soft Skills       : High
+  - Domain Knowledge  : Intermediate
+  - Communication     : 83
+  - Aptitude          : 77
+
+READINESS ANALYSIS
+  - Readiness score      : 6.56/10
+  - Category             : Good
+  - Placement probability: 41.4%
+  - ML prediction        : Needs improvement
+  - Batch rank           : 125 of 300 (top 42%)
+  - Batch average score  : 6.35  | Placed students' avg: 6.66
+
+CATEGORY SCORES (0-100)
+  - Academic       : 74.5
+  - Experience     : 33.3
+  - Technical      : 45.0
+  - Soft Skills    : 86.7
+  - Certifications : 100.0
+
+SKILL GAP ANALYSIS (vs. placed students)
+  - Projects          : you 0% | benchmark 53% | gap 53%
+  - Coding Skills     : you 30% | benchmark 66% | gap 36%
+  - Attendance        : you 62% | benchmark 80% | gap 19%
+  - Domain Knowledge  : you 60% | benchmark 67% | gap 7%
+
+COMPANY-SPECIFIC READINESS
+  - Service-based (TCS / Infosys / Wipro type)          7.08/10  [READY]
+  - Data & Analytics firms                              5.66/10  [NOT YET]
+  - Product-based (Google / Microsoft / Amazon type)    5.29/10  [NOT YET]
+  - Startups                                             4.8/10  [NOT YET]
+
+RECOMMENDATIONS
+  [High  ] Build at least 2-3 projects and host them on GitHub to show practical skills.
+  [High  ] Strengthen coding: solve DSA problems daily on LeetCode / HackerRank.
+  [Medium] Raise attendance above 75% - many recruiters shortlist on academic standing.
+  [Medium] Biggest gap vs. placed students: Projects (0% vs benchmark 53%). Make it your first focus.

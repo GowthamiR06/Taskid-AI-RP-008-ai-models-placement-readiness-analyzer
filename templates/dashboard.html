@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<div class="card"><img src="{{ chart }}" alt="dashboard"></div>
+<div class="grid g2">
+  <div class="card">
+    <h2>🧠 Model performance</h2>
+    <p>Accuracy: <b>{{ '%.1f'|format(metrics.accuracy*100) }}%</b> · ROC-AUC: <b>{{ '%.3f'|format(metrics.roc_auc) }}</b> · 5-fold CV: <b>{{ '%.1f'|format(metrics.cv_accuracy*100) }}%</b></p>
+    <pre style="font-size:12px;overflow:auto">{{ metrics.report }}</pre>
+    <h3>Algorithm comparison (5-fold CV)</h3>
+    <table>{% for n, a in comparison.items() %}<tr><td>{{ n }}</td><td>{{ '%.1f'|format(a*100) }}%</td></tr>{% endfor %}</table>
+  </div>
+  <div class="card">
+    <h2>📋 Batch summary</h2>
+    <p>Students: <b>{{ batch.total_students }}</b> · Avg score: <b>{{ batch.avg_readiness }}</b> · Placement rate: <b>{{ batch.placement_rate }}%</b></p>
+    <p>Top performers: {% for s in batch.top_performers %}<a href="{{ url_for('student', student_id=s) }}">{{ s }}</a> {% endfor %}</p>
+    <p>At-risk students: {{ batch.at_risk|length }}</p>
+    <p>Weakest dimensions: <b>{{ batch.weakest_dimensions|join(', ') }}</b></p>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+{% block title %}{{ r.student_id }} – Readiness Report{% endblock %}
+{% block content %}
+<div class="grid g4">
+  <div class="card stat"><b>{{ r.readiness_score }}/10</b><span>Readiness score</span></div>
+  <div class="card stat"><b><span class="pill {{ r.readiness_category }}">{{ r.readiness_category }}</span></b><span>Category</span></div>
+  <div class="card stat"><b>{{ r.placement_probability }}%</b><span>ML placement probability</span></div>
+  <div class="card stat"><b>#{{ r.comparison.rank }}</b><span>of {{ r.comparison.batch_size }} (top {{ '%.0f'|format(100 - r.comparison.percentile) }}%)</span></div>
+</div>
+
+<div class="card">
+  <h2>👤 {{ r.student_id }} — {{ '✅ Likely to be placed' if r.predicted_placement else '⚠️ Needs improvement' }}</h2>
+  {% if r.actual_placed is defined %}<p class="muted">Recorded outcome in dataset: {{ 'Placed' if r.actual_placed else 'Not placed' }}</p>{% endif %}
+  {% for g, v in r.group_scores.items() %}
+    <div style="margin:8px 0"><div style="display:flex;justify-content:space-between"><span>{{ g }}</span><b>{{ v }}</b></div>
+    <div class="bar"><i style="width:{{ v }}%"></i></div></div>
+  {% endfor %}
+  {% if r.student_id != 'NEW-STUDENT' %}
+    <a class="btn alt" href="{{ url_for('report', student_id=r.student_id) }}">⬇ Download report (.txt)</a>
+  {% endif %}
+</div>
+
+<div class="grid g2">
+  <div class="card"><img src="{{ radar }}" alt="radar chart"></div>
+  <div class="card"><img src="{{ gaps_img }}" alt="skill gap chart"></div>
+</div>
+
+<div class="grid g2">
+  <div class="card">
+    <h2>🎯 Recommendations</h2>
+    <table>{% for rec in r.recommendations %}
+      <tr><td><span class="pill p-{{ rec.priority }}">{{ rec.priority }}</span></td><td>{{ rec.message }}</td></tr>
+    {% endfor %}</table>
+  </div>
+  <div class="card">
+    <h2>🏢 Company-specific readiness</h2>
+    <table><tr><th>Company type</th><th>Fit</th><th>Status</th></tr>
+    {% for c in r.company_readiness %}
+      <tr><td>{{ c.company_type }}</td><td>{{ c.score }}/10</td>
+      <td><span class="pill {{ 'ok' if c.ready else 'bad' }}">{{ 'READY' if c.ready else 'NOT YET' }}</span>
+      {% if not c.cgpa_eligible %}<div class="muted">needs CGPA ≥ {{ c.min_cgpa }}</div>{% endif %}</td></tr>
+    {% endfor %}</table>
+  </div>
+</div>
+
+<div class="card">
+  <h2>🧩 Skill gap analysis (vs. placed students)</h2>
+  {% if r.skill_gaps %}
+  <table><tr><th>Skill</th><th>You</th><th>Benchmark</th><th>Gap</th></tr>
+  {% for g in r.skill_gaps %}<tr><td>{{ g.label }}</td><td>{{ '%.0f'|format(g.student) }}%</td><td>{{ '%.0f'|format(g.benchmark) }}%</td><td><b>{{ '%.0f'|format(g.gap) }}%</b></td></tr>{% endfor %}</table>
+  {% else %}<p>No significant gaps – great job!</p>{% endif %}
+</div>
+<a class="btn" href="{{ url_for('index') }}">← Back</a>
+{% endblock %}

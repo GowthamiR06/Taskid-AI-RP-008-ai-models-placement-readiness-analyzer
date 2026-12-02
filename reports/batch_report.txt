@@ -1,0 +1,31 @@
+============================================================
+BATCH PLACEMENT READINESS REPORT
+Generated: 2026-12-02 10:37
+============================================================
+
+SUMMARY
+  - Total students          : 300
+  - Average readiness score : 6.35 (median 6.34)
+  - Placement rate          : 62.7%
+  - Avg ML placement prob.  : 62.9%
+
+CATEGORY DISTRIBUTION
+  - Low       : 0 students
+  - Average   : 95 students
+  - Good      : 201 students
+  - Excellent : 4 students
+
+TOP PERFORMERS : S058, S078, S074, S030, S162
+AT-RISK STUDENTS (score < 5): 18
+WEAKEST DIMENSIONS (batch)  : Projects, Internships, Certifications
+
+ML MODEL (Random Forest)
+  - Test accuracy : 73.33%
+  - ROC-AUC       : 0.823
+  - 5-fold CV acc : 70.00%
+
+RECOMMENDATIONS FOR THE BATCH
+  1. Give extra mentoring to the 18 at-risk students.
+  2. Run workshops on: Projects, Internships, Certifications.
+  3. Organise mock interviews, aptitude drills and coding bootcamps.
+  4. Encourage internships and real-world projects.

@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.env
+venv/
+.DS_Store
+# generated outputs you may NOT want to commit (screenshots/ and data/ ARE kept)
+reports/*.json

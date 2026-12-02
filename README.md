@@ -87,9 +87,8 @@ from placement_analyzer import PlacementReadinessAnalyzer
 an = PlacementReadinessAnalyzer(); an.load_data(); an.train_model()
 print(an.analyze_student("S001")["placement_probability"])
 ```
-
-## 📸 Screenshots
-Add your screenshots to `screenshots/` (CLI output, web home, student result, dashboard, company readiness, reports) and reference them here.
+### 🎥 Demo Video
+[Watch the demo on YouTube](https://youtu.be/vHvtbUYo3dE)
 
 ## 📜 Notes
 Data is synthetic and for learning purposes only. Scores are guidance, not a guarantee of placement.

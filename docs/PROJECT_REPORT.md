@@ -1,6 +1,6 @@
 # Project Report – AI Placement Readiness Analyzer (AI-RP-008)
 
-**Student name / code:** ____________  **Programme:** Free Online AI & Data Science Internship, Data Alcott Systems
+**Student name / Id:** Gowthami R /DAS014515 **Programme:** Free Online AI & Data Science Internship, Data Alcott Systems
 
 ## 1. Objective
 Build a system that assesses student placement readiness across academic, experience, technical, soft-skill and certification dimensions; predicts placement using machine learning; identifies skill gaps; and produces actionable recommendations.
@@ -35,5 +35,6 @@ Synthetic data; features are independent and placement noise is simulated, so re
 
 ## 6. Future work
 Real datasets, resume parsing, XGBoost / neural networks, SHAP explanations, user accounts, PDF reports.
+
 
 

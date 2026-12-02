@@ -1,6 +1,6 @@
 ============================================================
 PLACEMENT READINESS REPORT - S001
-Generated: 2026-12-02 10:37
+Generated: 2026-12-02 14:09
 ============================================================
 
 STUDENT PROFILE
@@ -18,7 +18,7 @@ STUDENT PROFILE
 READINESS ANALYSIS
   - Readiness score      : 6.56/10
   - Category             : Good
-  - Placement probability: 41.4%
+  - Placement probability: 31.8%
   - ML prediction        : Needs improvement
   - Batch rank           : 125 of 300 (top 42%)
   - Batch average score  : 6.35  | Placed students' avg: 6.66

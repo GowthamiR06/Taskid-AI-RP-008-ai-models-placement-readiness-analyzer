@@ -1,13 +1,13 @@
 ============================================================
 BATCH PLACEMENT READINESS REPORT
-Generated: 2026-12-02 10:37
+Generated: 2026-12-02 14:09
 ============================================================
 
 SUMMARY
   - Total students          : 300
   - Average readiness score : 6.35 (median 6.34)
   - Placement rate          : 62.7%
-  - Avg ML placement prob.  : 62.9%
+  - Avg ML placement prob.  : 63.1%
 
 CATEGORY DISTRIBUTION
   - Low       : 0 students
@@ -20,9 +20,9 @@ AT-RISK STUDENTS (score < 5): 18
 WEAKEST DIMENSIONS (batch)  : Projects, Internships, Certifications
 
 ML MODEL (Random Forest)
-  - Test accuracy : 73.33%
-  - ROC-AUC       : 0.823
-  - 5-fold CV acc : 70.00%
+  - Test accuracy : 75.00%
+  - ROC-AUC       : 0.805
+  - 5-fold CV acc : 72.00%
 
 RECOMMENDATIONS FOR THE BATCH
   1. Give extra mentoring to the 18 at-risk students.
